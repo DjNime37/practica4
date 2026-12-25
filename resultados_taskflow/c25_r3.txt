@@ -1,0 +1,53 @@
+This is ApacheBench, Version 2.3 <$Revision: 1903618 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking localhost (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Completed 600 requests
+Completed 700 requests
+Completed 800 requests
+Completed 900 requests
+Completed 1000 requests
+Finished 1000 requests
+
+
+Server Software:        Apache/2.4.58
+Server Hostname:        localhost
+Server Port:            80
+
+Document Path:          /taskflow/public/buscar.php?q=prueba
+Document Length:        10181852 bytes
+
+Concurrency Level:      25
+Time taken for tests:   24.746 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      10182292000 bytes
+HTML transferred:       10181852000 bytes
+Requests per second:    40.41 [#/sec] (mean)
+Time per request:       618.654 [ms] (mean)
+Time per request:       24.746 [ms] (mean, across all concurrent requests)
+Transfer rate:          401825.76 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    1   2.9      0      16
+Processing:   223  615 120.5    591    1722
+Waiting:       11   86 142.7     48    1326
+Total:        223  616 120.5    591    1722
+
+Percentage of the requests served within a certain time (ms)
+  50%    591
+  66%    606
+  75%    621
+  80%    623
+  90%    656
+  95%    750
+  98%   1099
+  99%   1197
+ 100%   1722 (longest request)
